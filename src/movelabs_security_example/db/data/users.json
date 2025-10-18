@@ -1,0 +1,16 @@
+{
+  "johndoe": {
+    "username": "johndoe",
+    "email": "johndoe@example.com",
+    "full_name": "John Doe",
+    "disabled": false,
+    "hashed_password": "$argon2id$v=19$m=65536,t=3,p=4$wagCPXjifgvUFBzq4hqe3w$CYaIb8sB+wtD+Vu/P4uod1+Qof8h+1g7bbDlBID48Rc"
+  },
+  "alice": {
+    "username": "alice",
+    "email": "alice@example.com",
+    "full_name": "Alice Smith",
+    "disabled": false,
+    "hashed_password": "$argon2id$v=19$m=65536,t=3,p=4$UYeElffV5GINBQ8jF0OWtA$PmbIwqlF6kGAdIC8DzIH9L/YAJYFRL9e5zBjtg65gFk"
+  }
+}

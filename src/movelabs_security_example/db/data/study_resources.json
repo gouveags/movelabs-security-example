@@ -1,0 +1,164 @@
+[
+  {
+    "id": 1,
+    "title": "Understanding HTTPS and TLS",
+    "level": "beginner",
+    "category": "cryptography",
+    "summary": "Learn the fundamentals of secure communication over the internet. Covers how HTTPS encrypts data in transit and why it's essential for protecting sensitive information from man-in-the-middle attacks.",
+    "url": "https://www.cloudflare.com/learning/ssl/what-is-https/",
+    "order": 1
+  },
+  {
+    "id": 2,
+    "title": "Password Storage Best Practices",
+    "level": "beginner",
+    "category": "authentication",
+    "summary": "Deep dive into secure password storage using modern hashing algorithms like Argon2, bcrypt, and scrypt. Learn why plain text or simple hashing is insufficient and how salting prevents rainbow table attacks.",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html",
+    "order": 2
+  },
+  {
+    "id": 3,
+    "title": "Authentication vs Authorization",
+    "level": "beginner",
+    "category": "authorization",
+    "summary": "Understand the critical difference between authentication (proving who you are) and authorization (what you're allowed to do). Essential foundation for implementing secure access control systems.",
+    "url": "https://auth0.com/docs/get-started/identity-fundamentals/authentication-and-authorization",
+    "order": 3
+  },
+  {
+    "id": 4,
+    "title": "JWT Security Best Practices",
+    "level": "intermediate",
+    "category": "authentication",
+    "summary": "Comprehensive guide to securing JSON Web Tokens: short expiration times, secure storage, algorithm selection (RS256 vs HS256), and why you should never store sensitive data in JWT payloads.",
+    "url": "https://curity.io/resources/learn/jwt-best-practices/",
+    "order": 4
+  },
+  {
+    "id": 5,
+    "title": "OWASP Top 10 Web Application Security Risks",
+    "level": "intermediate",
+    "category": "owasp",
+    "summary": "The industry-standard awareness document for web application security. Learn about the most critical security risks including broken access control, cryptographic failures, and injection attacks.",
+    "url": "https://owasp.org/www-project-top-ten/",
+    "order": 5
+  },
+  {
+    "id": 6,
+    "title": "SQL Injection Prevention",
+    "level": "intermediate",
+    "category": "web_vulnerabilities",
+    "summary": "Master techniques to prevent SQL injection attacks using parameterized queries, prepared statements, and input validation. Includes real-world examples and secure coding patterns.",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html",
+    "order": 6
+  },
+  {
+    "id": 7,
+    "title": "Cross-Site Scripting (XSS) Prevention",
+    "level": "intermediate",
+    "category": "web_vulnerabilities",
+    "summary": "Learn how XSS attacks work and how to defend against them through proper input validation, output encoding, Content Security Policy, and sanitization techniques.",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cross_Site_Scripting_Prevention_Cheat_Sheet.html",
+    "order": 7
+  },
+  {
+    "id": 8,
+    "title": "CORS Security Tutorial",
+    "level": "intermediate",
+    "category": "api_security",
+    "summary": "Understand Cross-Origin Resource Sharing (CORS) and how to configure it securely. Learn why allowing all origins (*) is dangerous and how to implement the principle of least privilege.",
+    "url": "https://auth0.com/blog/cors-tutorial-a-guide-to-cross-origin-resource-sharing/",
+    "order": 8
+  },
+  {
+    "id": 9,
+    "title": "OWASP API Security Top 10",
+    "level": "advanced",
+    "category": "api_security",
+    "summary": "Specialized security risks for APIs including broken object level authorization, broken authentication, excessive data exposure, and lack of rate limiting. Essential for backend developers.",
+    "url": "https://owasp.org/API-Security/",
+    "order": 9
+  },
+  {
+    "id": 10,
+    "title": "REST API Security Best Practices",
+    "level": "advanced",
+    "category": "api_security",
+    "summary": "Comprehensive REST security cheat sheet covering authentication, authorization, transport security, rate limiting, input validation, and secure error handling for production APIs.",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/REST_Security_Cheat_Sheet.html",
+    "order": 10
+  },
+  {
+    "id": 11,
+    "title": "Secure Session Management",
+    "level": "advanced",
+    "category": "authentication",
+    "summary": "Advanced techniques for managing user sessions securely: session fixation prevention, secure cookie flags, session timeout strategies, and protecting against session hijacking.",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Session_Management_Cheat_Sheet.html",
+    "order": 11
+  },
+  {
+    "id": 12,
+    "title": "Input Validation and Sanitization",
+    "level": "advanced",
+    "category": "secure_coding",
+    "summary": "Master input validation strategies using allowlists, proper type checking, length restrictions, and context-aware output encoding to prevent injection attacks.",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Input_Validation_Cheat_Sheet.html",
+    "order": 12
+  },
+  {
+    "id": 13,
+    "title": "Security Headers Implementation",
+    "level": "advanced",
+    "category": "secure_coding",
+    "summary": "Implement critical HTTP security headers like Content-Security-Policy, X-Frame-Options, Strict-Transport-Security, and X-Content-Type-Options to protect against common attacks.",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/HTTP_Headers_Cheat_Sheet.html",
+    "order": 13
+  },
+  {
+    "id": 14,
+    "title": "Threat Modeling for Web Applications",
+    "level": "expert",
+    "category": "testing",
+    "summary": "Learn to identify security threats during design phase using STRIDE methodology. Create threat models that help prioritize security controls and reduce attack surface.",
+    "url": "https://owasp.org/www-community/Threat_Modeling",
+    "order": 14
+  },
+  {
+    "id": 15,
+    "title": "Penetration Testing Guide",
+    "level": "expert",
+    "category": "testing",
+    "summary": "OWASP Testing Guide covering comprehensive security testing methodology: information gathering, configuration testing, authentication testing, session management testing, and more.",
+    "url": "https://owasp.org/www-project-web-security-testing-guide/",
+    "order": 15
+  },
+  {
+    "id": 16,
+    "title": "Secure Software Development Lifecycle",
+    "level": "expert",
+    "category": "secure_coding",
+    "summary": "Integrate security into every phase of development: requirements, design, implementation, testing, and deployment. Learn about security by design principles and DevSecOps practices.",
+    "url": "https://owasp.org/www-project-integration-standards/",
+    "order": 16
+  },
+  {
+    "id": 17,
+    "title": "Cryptographic Best Practices",
+    "level": "expert",
+    "category": "cryptography",
+    "summary": "Advanced cryptography guide covering algorithm selection, key management, secure random number generation, and common pitfalls like using ECB mode or weak key derivation functions.",
+    "url": "https://cheatsheetseries.owasp.org/cheatsheets/Cryptographic_Storage_Cheat_Sheet.html",
+    "order": 17
+  },
+  {
+    "id": 18,
+    "title": "API Rate Limiting and Throttling",
+    "level": "advanced",
+    "category": "api_security",
+    "summary": "Protect your APIs from abuse and DDoS attacks through rate limiting strategies: fixed window, sliding window, token bucket algorithms, and distributed rate limiting.",
+    "url": "https://www.cloudflare.com/learning/bots/what-is-rate-limiting/",
+    "order": 18
+  }
+]

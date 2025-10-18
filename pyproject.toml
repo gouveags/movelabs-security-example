@@ -1,0 +1,32 @@
+[project]
+name = "movelabs-security-example"
+version = "0.1.0"
+description = "A security-focused FastAPI example with JWT authentication and protected endpoints"
+readme = "README.md"
+authors = [
+    { name = "Gabriel Gouvêa", email = "gouswat@gmail.com" }
+]
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.119.0",
+    "pwdlib[argon2]>=0.2.1",
+    "pyjwt>=2.10.1",
+    "python-multipart>=0.0.20",
+    "uvicorn>=0.37.0",
+    "requests>=2.32.0",
+    "email-validator>=2.1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+    "httpx>=0.28.0",
+]
+
+[project.scripts]
+start = "movelabs_security_example:main"
+test = "pytest:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
